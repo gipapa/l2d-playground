@@ -1,0 +1,186 @@
+[
+  {
+    "character": "angelica",
+    "skin": "066403",
+    "name": "安潔莉卡",
+    "costume": "霓虹救星",
+    "portrait": "0/default",
+    "reward": "2/default"
+  },
+  {
+    "character": "aquila",
+    "skin": "067902",
+    "name": "阿奇拉",
+    "costume": "封印的欲望",
+    "portrait": "0/default",
+    "reward": "2/stage1"
+  },
+  {
+    "character": "dalvi",
+    "skin": "061302",
+    "name": "達非",
+    "costume": "明月",
+    "portrait": "0/default",
+    "reward": "2/default"
+  },
+  {
+    "character": "eclipse",
+    "skin": "000706",
+    "name": "伊柯利普斯",
+    "costume": "惡夢兔女郎",
+    "portrait": "0/default",
+    "reward": "2/default"
+  },
+  {
+    "character": "elise",
+    "skin": "060802",
+    "name": "愛麗潔",
+    "costume": "代號O",
+    "portrait": "0/default",
+    "reward": "2/default"
+  },
+  {
+    "character": "granhildr",
+    "skin": "067104",
+    "name": "葛蘭西特",
+    "costume": "戰地醫護兵",
+    "portrait": "0/default",
+    "reward": "2/default"
+  },
+  {
+    "character": "justia",
+    "skin": "000296",
+    "name": "悠絲緹亞",
+    "costume": "仲夏之夢",
+    "portrait": "0/default",
+    "reward": "2/default"
+  },
+  {
+    "character": "liberta",
+    "skin": "003892",
+    "name": "黎維塔",
+    "costume": "享樂主義者",
+    "portrait": "0/default",
+    "reward": "2/default"
+  },
+  {
+    "character": "loen",
+    "skin": "003203",
+    "name": "羅安",
+    "costume": "名人兔女郎",
+    "portrait": "0/default",
+    "reward": "2/default"
+  },
+  {
+    "character": "luvencia",
+    "skin": "067592",
+    "name": "盧班希亞",
+    "costume": "疾馳聖誕",
+    "portrait": "0/default",
+    "reward": "2/stage1"
+  },
+  {
+    "character": "morpeah",
+    "skin": "003402",
+    "name": "墨菲亞",
+    "costume": "白日夢兔女郎",
+    "portrait": "0/default",
+    "reward": "2/default"
+  },
+  {
+    "character": "nebris",
+    "skin": "003303",
+    "name": "內布利斯",
+    "costume": "新進員工",
+    "portrait": "0/default",
+    "reward": "2/default"
+  },
+  {
+    "character": "olivier",
+    "skin": "003604",
+    "name": "奧利維爾",
+    "costume": "引退的傳奇",
+    "portrait": "0/default",
+    "reward": "2/default"
+  },
+  {
+    "character": "palette",
+    "skin": "004202",
+    "name": "帕萊特",
+    "costume": "奇蹟紫羅蘭",
+    "portrait": "0/default",
+    "reward": "2/default"
+  },
+  {
+    "character": "scheherazade",
+    "skin": "000396",
+    "name": "莎赫拉查德",
+    "costume": "致勝王牌",
+    "portrait": "0/default",
+    "reward": "2/default"
+  },
+  {
+    "character": "sylvia",
+    "skin": "001006",
+    "name": "席比雅",
+    "costume": "比基尼特務",
+    "portrait": "0/default",
+    "reward": "2/default"
+  },
+  {
+    "character": "teresse",
+    "skin": "001106",
+    "name": "泰瑞絲",
+    "costume": "保健社",
+    "portrait": "0/default",
+    "reward": "2/default"
+  },
+  {
+    "character": "teresse",
+    "skin": "001197",
+    "name": "泰瑞絲",
+    "costume": "奶牛比基尼",
+    "portrait": "0/default",
+    "reward": "2/default"
+  },
+  {
+    "character": "tyr",
+    "skin": "004102",
+    "name": "提爾",
+    "costume": "軟萌兔女郎",
+    "portrait": "0/default",
+    "reward": "2/default"
+  },
+  {
+    "character": "ventana",
+    "skin": "067004",
+    "name": "班塔納",
+    "costume": "溫泉修行者",
+    "portrait": "0/default",
+    "reward": "2/default"
+  },
+  {
+    "character": "wilhelmina",
+    "skin": "067603",
+    "name": "威廉明娜",
+    "costume": "水上樂園女王",
+    "portrait": "0/default",
+    "reward": "2/default"
+  },
+  {
+    "character": "yuri",
+    "skin": "065193",
+    "name": "尤里",
+    "costume": "永遠的吉祥物",
+    "portrait": "0/default",
+    "reward": "2/default"
+  },
+  {
+    "character": "zenith",
+    "skin": "061492",
+    "name": "傑尼斯",
+    "costume": "神秘兔女郎",
+    "portrait": "0/default",
+    "reward": "2/default"
+  }
+]

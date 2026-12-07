@@ -1,0 +1,15 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#f6f1e8"><title>幕間劇場 · L2D Playground</title><link rel="stylesheet" href="style.css"></head><body>
+<header><div class="shell bar"><a class="wordmark" href="./"><span class="mark" aria-hidden="true">◐</span> 幕間劇場</a><a href="demo.txt" download="示範劇本.txt">下載劇本範本 ↧</a></div></header>
+<main class="shell">
+<section id="setup" class="layout">
+<div class="poster"><div class="poster-top">私 房 劇 目 <span>✳</span></div><div class="disc" aria-hidden="true"></div><div class="poster-copy"><span class="poster-caption">本 場 演 出</span><h1 id="poster-title">最後一首點播</h1><p id="poster-cast">尤里 ／ 永遠的吉祥物</p></div><div class="ticket"><span>幕間劇場</span><span>單人席　✳</span></div></div>
+<div class="desk"><h2>準備開演</h2><p class="intro">帶一本劇本，選一套造型。故事由你作決定。</p>
+<form id="setup-form">
+<div class="field"><label for="script-file">劇本文字檔</label><div class="file-row"><label for="script-file" class="file-button">選擇 TXT</label><span id="file-name">使用示範劇本</span><input id="script-file" type="file" accept=".txt,text/plain"></div>
+<details><summary>查看或編寫劇本</summary><textarea id="source" aria-label="劇本內容" rows="9" spellcheck="false"></textarea><p class="hint">每行一句台詞即可開演。分支寫法見<a href="demo.txt" target="_blank" rel="noopener">示範劇本</a>。匯入的文字只在這個分頁讀取。</p></details></div>
+<div class="field"><label for="cast-url">角色造型連結</label><input type="url" id="cast-url" required value="https://l2dviewer-k7q2.pages.dev/#/g/bd2/c/yuri?skin=065193"><details><summary>選用支援「有緣之客」的造型</summary><select id="cast-list" aria-label="可選造型"></select></details></div>
+<p class="error" id="error" role="alert"></p><button class="primary" id="start" disabled>開始演出 <span>→</span></button></form></div></section>
+<section id="play" hidden><div class="playbar"><button class="quiet" id="back">← 回到劇本設定</button><span id="play-title"></span></div>
+<div class="performance"><div class="framebar"><strong id="costume"></strong><a id="external" target="_blank" rel="noopener noreferrer">在原站開啟 ↗</a></div><div id="stage"></div></div>
+<article class="dialogue"><div class="metadata"><span id="where"></span><span id="page"></span></div><h2 id="speaker"></h2><p id="line" aria-live="polite" tabindex="-1"></p><div id="actions"></div></article></section>
+</main><script type="module" src="app.mjs"></script></body></html>
