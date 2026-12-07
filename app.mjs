@@ -1,3 +1,4 @@
+import {mountPortrait} from "./portrait.mjs";
 import {parseScript, resolveCast, origin} from "./engine.mjs";
 const el = id => document.getElementById(id);
 let cast = [], game, actor, scene, beat, generation = 0, ready = false, reading = false;
@@ -32,14 +33,27 @@ el("cast-list").onchange=()=>{
   el("cast-url").value=origin+"/#/g/bd2/c/"+c+"?skin="+s;
   report();updatePreview();
 };
+const needsInlinePortrait = /iPad|iPhone|iPod/.test(navigator.userAgent)
+  || (/AppleWebKit/.test(navigator.userAgent) && !/Chrome|Chromium|Edg|OPR/.test(navigator.userAgent));
+let unmountPortrait;
+function clearStage() {
+  unmountPortrait?.();
+  unmountPortrait = undefined;
+  el("stage").replaceChildren();
+}
 function mount(url, reward=false){
+  clearStage();
+  el("play").classList.toggle("reward",reward);
+  el("costume").textContent=actor.name+" ／ "+actor.costume+(reward?" ／ 有緣之客":"");
+  el("external").href=url;
+  if (!reward && needsInlinePortrait) {
+    unmountPortrait = mountPortrait(el("stage"), actor);
+    return;
+  }
   const frame=document.createElement("iframe");
   frame.title=actor.name+"・"+(reward?"有緣之客":"角色立繪");
   frame.referrerPolicy="no-referrer";frame.allow="fullscreen";frame.allowFullscreen=true;
   frame.src=url;el("stage").replaceChildren(frame);
-  el("play").classList.toggle("reward",reward);
-  el("costume").textContent=actor.name+" ／ "+actor.costume+(reward?" ／ 有緣之客":"");
-  el("external").href=url;
 }
 function action(text,run){
   const b=document.createElement("button");b.textContent=text;b.onclick=run;el("actions").append(b);
@@ -69,7 +83,7 @@ el("setup-form").onsubmit=e=>{
   catch(err){report(err.message);return}
   el("setup").hidden=true;el("play").hidden=false;el("play-title").textContent=game.title;mount(actor.portraitURL);go(game.scenes[0].id);window.scrollTo(0,0);
 };
-el("back").onclick=()=>{el("stage").replaceChildren();el("play").hidden=true;el("setup").hidden=false;el("start").focus();};
+el("back").onclick=()=>{clearStage();el("play").hidden=true;el("setup").hidden=false;el("start").focus();};
 async function load(path){const r=await fetch(path);if(!r.ok)throw Error("讀取失敗："+path);return r;}
 try{
   const [index,demo]=await Promise.all([load("./cast.json").then(r=>r.json()),load("./demo.txt").then(r=>r.text())]);
