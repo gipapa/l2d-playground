@@ -32,14 +32,38 @@ el("cast-list").onchange=()=>{
   el("cast-url").value=origin+"/#/g/bd2/c/"+c+"?skin="+s;
   report();updatePreview();
 };
+// On WebKit the viewer's iframe can fail when its service worker serves the pack.
+const useSeparateViewer = /iPad|iPhone|iPod/.test(navigator.userAgent)
+  || (/AppleWebKit/.test(navigator.userAgent) && !/Chrome|Chromium|Edg|OPR/.test(navigator.userAgent));
+
 function mount(url, reward=false){
-  const frame=document.createElement("iframe");
-  frame.title=actor.name+"・"+(reward?"有緣之客":"角色立繪");
-  frame.referrerPolicy="no-referrer";frame.allow="fullscreen";frame.allowFullscreen=true;
-  frame.src=url;el("stage").replaceChildren(frame);
-  el("play").classList.toggle("reward",reward);
-  el("costume").textContent=actor.name+" ／ "+actor.costume+(reward?" ／ 有緣之客":"");
-  el("external").href=url;
+  const kind = reward ? "有緣之客" : "角色立繪";
+  const stage = el("stage");
+  const external = el("external");
+  external.href = url;
+  el("play").classList.toggle("reward", reward);
+  el("costume").textContent = actor.name + " ／ " + actor.costume + (reward ? " ／ " + kind : "");
+
+  if (useSeparateViewer) {
+    const panel = document.createElement("div");
+    panel.className = "viewer-panel";
+    const link = external.cloneNode();
+    link.removeAttribute("id");
+    link.textContent = "在新分頁開啟" + kind + " ↗";
+    const hint = document.createElement("p");
+    hint.textContent = "看完後切回此分頁，就能接續劇情。";
+    panel.append(link, hint);
+    stage.replaceChildren(panel);
+    return;
+  }
+
+  const frame = document.createElement("iframe");
+  frame.title = actor.name + "・" + kind;
+  frame.referrerPolicy = "no-referrer";
+  frame.allow = "fullscreen";
+  frame.allowFullscreen = true;
+  frame.src = url;
+  stage.replaceChildren(frame);
 }
 function action(text,run){
   const b=document.createElement("button");b.textContent=text;b.onclick=run;el("actions").append(b);
@@ -60,7 +84,8 @@ function restart(){if(el("play").classList.contains("reward"))mount(actor.portra
 function reward(){
   mount(actor.rewardURL,true);
   el("where").textContent=game.title;el("page").textContent="通關";
-  el("speaker").textContent="有緣之客";el("line").textContent="在上方畫面與"+actor.name+"互動。";
+  el("speaker").textContent="有緣之客";
+  el("line").textContent = "從上方開啟互動畫面，與" + actor.name + "見面。";
   el("actions").replaceChildren();action("再演一次",restart);window.scrollTo(0,0);
 }
 el("setup-form").onsubmit=e=>{
