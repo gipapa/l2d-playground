@@ -1,3 +1,4 @@
+import {mountReward} from "./reward.mjs";
 import {mountPortrait} from "./portrait.mjs";
 import {parseScript, resolveCast, origin} from "./engine.mjs";
 const el = id => document.getElementById(id);
@@ -33,12 +34,12 @@ el("cast-list").onchange=()=>{
   el("cast-url").value=origin+"/#/g/bd2/c/"+c+"?skin="+s;
   report();updatePreview();
 };
-const needsInlinePortrait = /iPad|iPhone|iPod/.test(navigator.userAgent)
+const usesNativeViewer = /iPad|iPhone|iPod/.test(navigator.userAgent)
   || (/AppleWebKit/.test(navigator.userAgent) && !/Chrome|Chromium|Edg|OPR/.test(navigator.userAgent));
-let unmountPortrait;
+let unmountNativeViewer;
 function clearStage() {
-  unmountPortrait?.();
-  unmountPortrait = undefined;
+  unmountNativeViewer?.();
+  unmountNativeViewer = undefined;
   el("stage").replaceChildren();
 }
 function mount(url, reward=false){
@@ -46,8 +47,9 @@ function mount(url, reward=false){
   el("play").classList.toggle("reward",reward);
   el("costume").textContent=actor.name+" ／ "+actor.costume+(reward?" ／ 有緣之客":"");
   el("external").href=url;
-  if (!reward && needsInlinePortrait) {
-    unmountPortrait = mountPortrait(el("stage"), actor);
+  if (usesNativeViewer) {
+    const mountNative = reward ? mountReward : mountPortrait;
+    unmountNativeViewer = mountNative(el("stage"), actor);
     return;
   }
   const frame=document.createElement("iframe");

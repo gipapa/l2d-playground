@@ -21,7 +21,7 @@ function load(tag, path, hash) {
   });
 }
 
-function loadRuntime() {
+export function loadRuntime() {
   runtime ??= Promise.all([
     load("script", "iife/spine-player.min.js", "o/YsRtgy66GymAtJHiA61knO2OS0P1ugiHfeq4pHJT0zVvYffvq3eWKMJ7n1pNLV"),
     load("link", "spine-player.min.css", "54g0P4CfVQH2R7kc3FlnOuCeJsEShfT2kE7XLD4eSFa1/R3OKzaYKrq9PUF3DdVc")

@@ -37,7 +37,7 @@
 
 ## 造型連結
 
-支援 `https://l2dviewer-k7q2.pages.dev/#/g/bd2/c/yuri?skin=065193` 與同一造型的 `#/v/bd2/…` 分享連結。播放器依 [造型索引](cast.json) 分別找出立繪與「有緣之客」。沒有該互動的造型無法用作通關獎勵。原站更新後可用 `python3 tools/update-cast.py` 更新索引，再提交變更。索引只含名稱及公開頁面的路徑，模型及語音由原站提供。
+支援 `https://l2dviewer-k7q2.pages.dev/#/g/bd2/c/yuri?skin=065193` 與同一造型的 `#/v/bd2/…` 分享連結。播放器依 [造型索引](cast.json) 分別找出立繪與「有緣之客」。沒有該互動的造型無法用作通關獎勵。原站更新後可用 `python3 tools/update-cast.py` 更新索引，再提交變更。索引只含名稱及公開頁面的路徑。新增 Safari 通關造型時，也要在 [reward-models.mjs](reward-models.mjs) 加上對應的 Spine 檔案路徑，再執行測試。
 
 ## 開發及發佈
 
