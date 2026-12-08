@@ -60,9 +60,15 @@ export function resolveCast(input, cast) {
   if (parts[1]==="g" && parts[2]==="bd2" && parts[3]==="c") {
     char = parts[4]; skin = new URLSearchParams(query).get("skin");
   } else if(parts[1]==="v" && parts[2]==="bd2") { char=parts[3]; skin=parts[4]; }
+  try { if (char) char = decodeURIComponent(char); }
+  catch { throw new Error("角色連結的編碼有誤。"); }
+  if (parts[1] === "v" && skin) {
+    try { skin = decodeURIComponent(skin); }
+    catch { throw new Error("造型連結的編碼有誤。"); }
+  }
   if (!char || !skin) throw new Error("請先選擇一套造型，再複製包含造型編號的連結。");
   const item = cast.find(x=>x.character===char && x.skin===skin);
-  if (!item) throw new Error("目前索引中，這套造型沒有可用的「有緣之客」。請從支援清單選擇。");
-  const base = origin+"/#/v/bd2/"+char+"/"+skin+"/";
-  return {...item, portraitURL:base+item.portrait, rewardURL:base+item.reward};
+  if (!item) throw new Error("找不到這套造型的可播放立繪。請從造型清單選擇。");
+  const base = origin+"/#/v/bd2/"+encodeURIComponent(char)+"/"+encodeURIComponent(skin)+"/";
+  return {...item, portraitURL:base+item.portrait, rewardURL:item.reward ? base+item.reward : null};
 }

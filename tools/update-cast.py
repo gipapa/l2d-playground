@@ -23,9 +23,15 @@ for char in next(g for g in catalog['games'] if g['id'] == 'bd2')['characters']:
                     return f"{i}/{pack['poses'][0]['key']}"
         reward = route('bd2_dating')
         portrait = route('bd2_standing')
-        if reward and portrait:
-            cast.append(dict(character=char['key'], skin=skin['key'], name=char['name']['zh_tw'],
-                             costume=skin['name']['zh_tw'], portrait=portrait, reward=reward))
+        if not portrait:
+            continue
+        item = dict(character=char['key'], skin=skin['key'],
+                    name=char['name'].get('zh_tw') or char['name'].get('en') or char['key'],
+                    costume=skin['name'].get('zh_tw') or skin['name'].get('en') or skin['key'],
+                    portrait=portrait)
+        if reward:
+            item['reward'] = reward
+        cast.append(item)
 if not cast:
     raise ValueError('No eligible entries; check catalog schema')
 Path(__file__).resolve().parents[1].joinpath('cast.json').write_text(

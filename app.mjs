@@ -1,4 +1,3 @@
-import {mountReward} from "./reward.mjs";
 import {mountPortrait} from "./portrait.mjs";
 import {parseScript, resolveCast, origin} from "./engine.mjs";
 const el = id => document.getElementById(id);
@@ -31,7 +30,7 @@ el("cast-url").oninput=()=>{report();updatePreview()};
 el("cast-list").onchange=()=>{
   const [c,s]=el("cast-list").value.split("/");
   if(!s)return;
-  el("cast-url").value=origin+"/#/g/bd2/c/"+c+"?skin="+s;
+  el("cast-url").value=origin+"/#/g/bd2/c/"+encodeURIComponent(c)+"?skin="+encodeURIComponent(s);
   report();updatePreview();
 };
 const usesNativeViewer = /iPad|iPhone|iPod/.test(navigator.userAgent)
@@ -42,18 +41,16 @@ function clearStage() {
   unmountNativeViewer = undefined;
   el("stage").replaceChildren();
 }
-function mount(url, reward=false){
+function mountPortraitStage(url){
   clearStage();
-  el("play").classList.toggle("reward",reward);
-  el("costume").textContent=actor.name+" ／ "+actor.costume+(reward?" ／ 有緣之客":"");
+  el("costume").textContent=actor.name+" ／ "+actor.costume;
   el("external").href=url;
   if (usesNativeViewer) {
-    const mountNative = reward ? mountReward : mountPortrait;
-    unmountNativeViewer = mountNative(el("stage"), actor);
+    unmountNativeViewer = mountPortrait(el("stage"), actor);
     return;
   }
   const frame=document.createElement("iframe");
-  frame.title=actor.name+"・"+(reward?"有緣之客":"角色立繪");
+  frame.title=actor.name+"・角色立繪";
   frame.referrerPolicy="no-referrer";frame.allow="fullscreen";frame.allowFullscreen=true;
   frame.src=url;el("stage").replaceChildren(frame);
 }
@@ -68,22 +65,28 @@ function render(){
   if(beat<scene.lines.length-1)action("下一句 →",()=>{beat++;render()});
   else if(scene.choices.length)for(const c of scene.choices)action(c.label,()=>go(c.target));
   else if(scene.next)action("下一幕 →",()=>go(scene.next));
-  else if(scene.end==="win")action("領取通關獎勵 · 有緣之客",reward);
-  else action("再演一次",restart);
+  else {
+    if (scene.end === "win") {
+      el("page").textContent = "通關";
+      if (actor.rewardURL) {
+        const link = document.createElement("a");
+        link.className = "reward-link";
+        link.href = actor.rewardURL;
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+        link.textContent = "前往有緣之客 ↗";
+        el("actions").append(link);
+      }
+    }
+    action("再演一次", ()=>go(game.scenes[0].id));
+  }
   el("line").focus({preventScroll:true});
-}
-function restart(){if(el("play").classList.contains("reward"))mount(actor.portraitURL);go(game.scenes[0].id);}
-function reward(){
-  mount(actor.rewardURL,true);
-  el("where").textContent=game.title;el("page").textContent="通關";
-  el("speaker").textContent="有緣之客";el("line").textContent="在上方畫面與"+actor.name+"互動。";
-  el("actions").replaceChildren();action("再演一次",restart);window.scrollTo(0,0);
 }
 el("setup-form").onsubmit=e=>{
   e.preventDefault();if(!ready || reading)return;report();
   try{game=parseScript(el("source").value,fallback());actor=resolveCast(el("cast-url").value,cast);}
   catch(err){report(err.message);return}
-  el("setup").hidden=true;el("play").hidden=false;el("play-title").textContent=game.title;mount(actor.portraitURL);go(game.scenes[0].id);window.scrollTo(0,0);
+  el("setup").hidden=true;el("play").hidden=false;el("play-title").textContent=game.title;mountPortraitStage(actor.portraitURL);go(game.scenes[0].id);window.scrollTo(0,0);
 };
 el("back").onclick=()=>{clearStage();el("play").hidden=true;el("setup").hidden=false;el("start").focus();};
 async function load(path){const r=await fetch(path);if(!r.ok)throw Error("讀取失敗："+path);return r;}

@@ -7,7 +7,7 @@
 <form id="setup-form">
 <div class="field"><label for="script-file">劇本文字檔</label><div class="file-row"><label for="script-file" class="file-button">選擇 TXT</label><span id="file-name">使用示範劇本</span><input id="script-file" type="file" accept=".txt,text/plain"></div>
 <details><summary>查看或編寫劇本</summary><textarea id="source" aria-label="劇本內容" rows="9" spellcheck="false"></textarea><p class="hint">每行一句台詞即可開演。分支寫法見<a href="demo.txt" target="_blank" rel="noopener">示範劇本</a>。匯入的文字只在這個分頁讀取。</p></details></div>
-<div class="field"><label for="cast-url">角色造型連結</label><input type="url" id="cast-url" required placeholder="貼上 L2D 檢視器的角色造型網址" autocomplete="off"><details><summary>選用支援「有緣之客」的造型</summary><select id="cast-list" aria-label="可選造型"></select></details></div>
+<div class="field"><label for="cast-url">角色造型連結</label><input type="url" id="cast-url" required placeholder="貼上 L2D 檢視器的角色造型網址" autocomplete="off"><details><summary>從清單選擇造型</summary><select id="cast-list" aria-label="可選造型"></select></details></div>
 <p class="error" id="error" role="alert"></p><button class="primary" id="start" disabled>開始演出 <span>→</span></button></form></div></section>
 <section id="play" hidden><div class="playbar"><button class="quiet" id="back">← 回到劇本設定</button><span id="play-title"></span></div>
 <div class="performance"><div class="framebar"><strong id="costume"></strong><a id="external" target="_blank" rel="noopener noreferrer">在原站開啟 ↗</a></div><div id="stage"></div></div>

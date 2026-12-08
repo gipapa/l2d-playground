@@ -1,11 +1,81 @@
 [
   {
+    "character": "ailee",
+    "skin": "000004",
+    "name": "埃伊里",
+    "costume": "000004",
+    "portrait": "0/default"
+  },
+  {
+    "character": "alec",
+    "skin": "060301",
+    "name": "艾瑞克",
+    "costume": "毀滅之星",
+    "portrait": "0/default"
+  },
+  {
+    "character": "alec",
+    "skin": "060302",
+    "name": "艾瑞克",
+    "costume": "劍之毀滅者",
+    "portrait": "0/default"
+  },
+  {
+    "character": "anastasia",
+    "skin": "060501",
+    "name": "安娜塔西亞",
+    "costume": "和藹的女僕",
+    "portrait": "0/default"
+  },
+  {
+    "character": "anastasia",
+    "skin": "060502",
+    "name": "安娜塔西亞",
+    "costume": "火之塗鴉",
+    "portrait": "0/default"
+  },
+  {
+    "character": "andrew",
+    "skin": "062001",
+    "name": "安德魯",
+    "costume": "忠誠耿直的管家",
+    "portrait": "0/default"
+  },
+  {
+    "character": "andrew",
+    "skin": "062002",
+    "name": "安德魯",
+    "costume": "專家",
+    "portrait": "0/default"
+  },
+  {
+    "character": "angelica",
+    "skin": "066401",
+    "name": "安潔莉卡",
+    "costume": "墮落之星",
+    "portrait": "0/default"
+  },
+  {
+    "character": "angelica",
+    "skin": "066402",
+    "name": "安潔莉卡",
+    "costume": "泳池派對",
+    "portrait": "0/default"
+  },
+  {
     "character": "angelica",
     "skin": "066403",
     "name": "安潔莉卡",
     "costume": "霓虹救星",
     "portrait": "0/default",
     "reward": "2/default"
+  },
+  {
+    "character": "aquila",
+    "skin": "067901",
+    "name": "阿奇拉",
+    "costume": "戰場猛獸",
+    "portrait": "0/default"
   },
   {
     "character": "aquila",
@@ -16,12 +86,194 @@
     "reward": "2/stage1"
   },
   {
+    "character": "arines",
+    "skin": "103701",
+    "name": "阿里內斯",
+    "costume": "活力的祭司",
+    "portrait": "0/default"
+  },
+  {
+    "character": "asmode",
+    "skin": "300104",
+    "name": "阿斯摩德",
+    "costume": "300104",
+    "portrait": "0/default"
+  },
+  {
+    "character": "beatrice",
+    "skin": "103501",
+    "name": "比阿特麗絲",
+    "costume": "部族的大戰士",
+    "portrait": "0/default"
+  },
+  {
+    "character": "bernie",
+    "skin": "100801",
+    "name": "維爾尼",
+    "costume": "義賊少女",
+    "portrait": "0/default"
+  },
+  {
+    "character": "blade",
+    "skin": "003701",
+    "name": "布萊德",
+    "costume": "使者",
+    "portrait": "0/default"
+  },
+  {
+    "character": "blade",
+    "skin": "003702",
+    "name": "布萊德",
+    "costume": "溫泉劍客",
+    "portrait": "0/default"
+  },
+  {
+    "character": "blade",
+    "skin": "003703",
+    "name": "布萊德",
+    "costume": "小公主",
+    "portrait": "0/default"
+  },
+  {
+    "character": "blade",
+    "skin": "003793",
+    "name": "布萊德",
+    "costume": "慵懶夢境",
+    "portrait": "0/default"
+  },
+  {
+    "character": "carlson",
+    "skin": "103201",
+    "name": "卡森",
+    "costume": "傭兵騎士",
+    "portrait": "0/default"
+  },
+  {
+    "character": "casino_rudina",
+    "skin": "400098",
+    "name": "賭場露迪娜",
+    "costume": "400098",
+    "portrait": "0/default"
+  },
+  {
+    "character": "casual_valze",
+    "skin": "400064",
+    "name": "便服斐傑",
+    "costume": "400064",
+    "portrait": "0/default"
+  },
+  {
+    "character": "celia",
+    "skin": "060402",
+    "name": "西利亞",
+    "costume": "大魔女的後裔",
+    "portrait": "0/default"
+  },
+  {
+    "character": "celia",
+    "skin": "060403",
+    "name": "西利亞",
+    "costume": "化裝舞會兔女郎",
+    "portrait": "0/default"
+  },
+  {
+    "character": "celia",
+    "skin": "101601",
+    "name": "西利亞",
+    "costume": "詛咒之星",
+    "portrait": "0/default"
+  },
+  {
+    "character": "cynthia",
+    "skin": "063301",
+    "name": "辛西亞",
+    "costume": "酷寒中的熱氣",
+    "portrait": "0/default"
+  },
+  {
     "character": "dalvi",
     "skin": "061302",
     "name": "達非",
     "costume": "明月",
     "portrait": "0/default",
     "reward": "2/default"
+  },
+  {
+    "character": "dalvi",
+    "skin": "061305",
+    "name": "達非",
+    "costume": "暑假",
+    "portrait": "0/default"
+  },
+  {
+    "character": "dalvi",
+    "skin": "061306",
+    "name": "達非",
+    "costume": "詭計戀人",
+    "portrait": "0/default"
+  },
+  {
+    "character": "dalvi",
+    "skin": "061392",
+    "name": "達非",
+    "costume": "蝶夢",
+    "portrait": "0/default"
+  },
+  {
+    "character": "darian",
+    "skin": "004001",
+    "name": "達麗安",
+    "costume": "啟示之夢",
+    "portrait": "0/default"
+  },
+  {
+    "character": "darian",
+    "skin": "004002",
+    "name": "達麗安",
+    "costume": "苦甜兔女郎",
+    "portrait": "0/default"
+  },
+  {
+    "character": "darian",
+    "skin": "004091",
+    "name": "達麗安",
+    "costume": "啟蒙使者",
+    "portrait": "0/default"
+  },
+  {
+    "character": "determined_researcher",
+    "skin": "200551",
+    "name": "研究員",
+    "costume": "200551",
+    "portrait": "0/default"
+  },
+  {
+    "character": "diana",
+    "skin": "002401",
+    "name": "黛安娜",
+    "costume": "未知的探究者",
+    "portrait": "0/default"
+  },
+  {
+    "character": "diana",
+    "skin": "002403",
+    "name": "黛安娜",
+    "costume": "魔法革新者",
+    "portrait": "0/default"
+  },
+  {
+    "character": "diana",
+    "skin": "002406",
+    "name": "黛安娜",
+    "costume": "反烏托邦",
+    "portrait": "0/default"
+  },
+  {
+    "character": "eclipse",
+    "skin": "000701",
+    "name": "伊柯利普斯",
+    "costume": "空間魔女",
+    "portrait": "0/default"
   },
   {
     "character": "eclipse",
@@ -32,12 +284,194 @@
     "reward": "2/default"
   },
   {
+    "character": "eclipse",
+    "skin": "000707",
+    "name": "伊柯利普斯",
+    "costume": "海邊度假",
+    "portrait": "0/default"
+  },
+  {
+    "character": "eclipse",
+    "skin": "000708",
+    "name": "伊柯利普斯",
+    "costume": "夢中的新娘",
+    "portrait": "0/default"
+  },
+  {
+    "character": "eda",
+    "skin": "9018",
+    "name": "艾達",
+    "costume": "9018",
+    "portrait": "0/default"
+  },
+  {
+    "character": "eleaneer",
+    "skin": "061101",
+    "name": "艾尼爾",
+    "costume": "貫穿的魔弓",
+    "portrait": "0/default"
+  },
+  {
+    "character": "eleaneer",
+    "skin": "061102",
+    "name": "艾尼爾",
+    "costume": "B級偶像",
+    "portrait": "0/default"
+  },
+  {
+    "character": "eleaneer",
+    "skin": "061103",
+    "name": "艾尼爾",
+    "costume": "酷魅兔女郎",
+    "portrait": "0/default"
+  },
+  {
+    "character": "eleanor",
+    "skin": "400056",
+    "name": "艾莉諾",
+    "costume": "400056",
+    "portrait": "0/default"
+  },
+  {
+    "character": "elise",
+    "skin": "060801",
+    "name": "愛麗潔",
+    "costume": "可愛的小姐",
+    "portrait": "0/default"
+  },
+  {
     "character": "elise",
     "skin": "060802",
     "name": "愛麗潔",
     "costume": "代號O",
     "portrait": "0/default",
     "reward": "2/default"
+  },
+  {
+    "character": "elise",
+    "skin": "060804",
+    "name": "愛麗潔",
+    "costume": "天真的小姐",
+    "portrait": "0/default"
+  },
+  {
+    "character": "ellin",
+    "skin": "ellin",
+    "name": "Ellin",
+    "costume": "ellin",
+    "portrait": "0/default"
+  },
+  {
+    "character": "elpis",
+    "skin": "003101",
+    "name": "厄爾比斯",
+    "costume": "救贖之手",
+    "portrait": "0/default"
+  },
+  {
+    "character": "emma",
+    "skin": "101301",
+    "name": "艾瑪",
+    "costume": "難伺候的問題學生",
+    "portrait": "0/default"
+  },
+  {
+    "character": "emma",
+    "skin": "101302",
+    "name": "艾瑪",
+    "costume": "學校女王",
+    "portrait": "0/default"
+  },
+  {
+    "character": "eris",
+    "skin": "020001",
+    "name": "艾莉絲",
+    "costume": "受祝福的冒險家",
+    "portrait": "0/default"
+  },
+  {
+    "character": "eris",
+    "skin": "020002",
+    "name": "艾莉絲",
+    "costume": "只屬於你的貓咪",
+    "portrait": "0/default"
+  },
+  {
+    "character": "fred",
+    "skin": "100201",
+    "name": "弗雷德",
+    "costume": "盧戈守衛隊",
+    "portrait": "0/default"
+  },
+  {
+    "character": "garinoth",
+    "skin": "300103",
+    "name": "加里諾斯",
+    "costume": "300103",
+    "portrait": "0/default"
+  },
+  {
+    "character": "glacia",
+    "skin": "066902",
+    "name": "克蕾西亞",
+    "costume": "愛麗絲",
+    "portrait": "0/default"
+  },
+  {
+    "character": "glacia",
+    "skin": "066906",
+    "name": "克蕾西亞",
+    "costume": "糾察隊",
+    "portrait": "0/default"
+  },
+  {
+    "character": "glacia",
+    "skin": "066907",
+    "name": "克蕾西亞",
+    "costume": "天守繼承者",
+    "portrait": "0/default"
+  },
+  {
+    "character": "goblin_slayer",
+    "skin": "020601",
+    "name": "哥布林殺手",
+    "costume": "小鬼殺手",
+    "portrait": "0/default"
+  },
+  {
+    "character": "granadair",
+    "skin": "067701",
+    "name": "葛拉娜德",
+    "costume": "淨化巫女",
+    "portrait": "0/default"
+  },
+  {
+    "character": "granadair",
+    "skin": "067702",
+    "name": "葛拉娜德",
+    "costume": "葛洛堤女王",
+    "portrait": "0/default"
+  },
+  {
+    "character": "granhildr",
+    "skin": "067101",
+    "name": "葛蘭西特",
+    "costume": "虛無之星",
+    "portrait": "0/default"
+  },
+  {
+    "character": "granhildr",
+    "skin": "067102",
+    "name": "葛蘭西特",
+    "costume": "回歸偶像",
+    "portrait": "0/default"
+  },
+  {
+    "character": "granhildr",
+    "skin": "067103",
+    "name": "葛蘭西特",
+    "costume": "惡作劇幽靈",
+    "portrait": "0/default"
   },
   {
     "character": "granhildr",
@@ -48,12 +482,341 @@
     "reward": "2/default"
   },
   {
+    "character": "gray",
+    "skin": "000401",
+    "name": "格雷",
+    "costume": "迷霧神射手",
+    "portrait": "0/default"
+  },
+  {
+    "character": "gray",
+    "skin": "000402",
+    "name": "格雷",
+    "costume": "B級老闆",
+    "portrait": "0/default"
+  },
+  {
+    "character": "gray",
+    "skin": "000403",
+    "name": "格雷",
+    "costume": "先鋒大將",
+    "portrait": "0/default"
+  },
+  {
+    "character": "gray",
+    "skin": "000406",
+    "name": "格雷",
+    "costume": "泳池派對",
+    "portrait": "0/default"
+  },
+  {
+    "character": "greta",
+    "skin": "400034",
+    "name": "珂蕾塔",
+    "costume": "400034",
+    "portrait": "0/default"
+  },
+  {
+    "character": "guild_receptionist_liza",
+    "skin": "300601",
+    "name": "公會接待員莉莎",
+    "costume": "300601",
+    "portrait": "0/default"
+  },
+  {
+    "character": "gynt",
+    "skin": "100101",
+    "name": "君特",
+    "costume": "盧戈獵人",
+    "portrait": "0/default"
+  },
+  {
+    "character": "hansen",
+    "skin": "400018",
+    "name": "漢森",
+    "costume": "400018",
+    "portrait": "0/default"
+  },
+  {
+    "character": "helena",
+    "skin": "061001",
+    "name": "海倫娜",
+    "costume": "頂尖偶像",
+    "portrait": "0/default"
+  },
+  {
+    "character": "helena",
+    "skin": "061002",
+    "name": "海倫娜",
+    "costume": "B級偶像",
+    "portrait": "0/default"
+  },
+  {
+    "character": "helena",
+    "skin": "061003",
+    "name": "海倫娜",
+    "costume": "客棧暖陽",
+    "portrait": "0/default"
+  },
+  {
+    "character": "helena",
+    "skin": "061092",
+    "name": "海倫娜",
+    "costume": "閃耀新星",
+    "portrait": "0/default"
+  },
+  {
+    "character": "high_elf_archer",
+    "skin": "020801",
+    "name": "妖精弓手",
+    "costume": "星風之女",
+    "portrait": "0/default"
+  },
+  {
+    "character": "hikage",
+    "skin": "020501",
+    "name": "日影",
+    "costume": "和藹的無情",
+    "portrait": "0/default"
+  },
+  {
+    "character": "ikaruga",
+    "skin": "021001",
+    "name": "斑鳩",
+    "costume": "清廉之焰",
+    "portrait": "0/default"
+  },
+  {
+    "character": "ingrid",
+    "skin": "063001",
+    "name": "英格利得",
+    "costume": "卡迪斯的子彈",
+    "portrait": "0/default"
+  },
+  {
+    "character": "jayden",
+    "skin": "101201",
+    "name": "傑登",
+    "costume": "美少女信奉者",
+    "portrait": "0/default"
+  },
+  {
+    "character": "jayden",
+    "skin": "101202",
+    "name": "傑登",
+    "costume": "漫畫研究社",
+    "portrait": "0/default"
+  },
+  {
+    "character": "julie",
+    "skin": "063401",
+    "name": "茱莉",
+    "costume": "恢復師",
+    "portrait": "0/default"
+  },
+  {
+    "character": "justia",
+    "skin": "000201",
+    "name": "悠絲緹亞",
+    "costume": "血騎士",
+    "portrait": "0/default"
+  },
+  {
+    "character": "justia",
+    "skin": "000202",
+    "name": "悠絲緹亞",
+    "costume": "皎潔死神",
+    "portrait": "0/default"
+  },
+  {
+    "character": "justia",
+    "skin": "000203",
+    "name": "悠絲緹亞",
+    "costume": "血之貪食者",
+    "portrait": "0/default"
+  },
+  {
+    "character": "justia",
+    "skin": "000204",
+    "name": "悠絲緹亞",
+    "costume": "劍道社",
+    "portrait": "0/default"
+  },
+  {
+    "character": "justia",
+    "skin": "000206",
+    "name": "悠絲緹亞",
+    "costume": "泳池派對",
+    "portrait": "0/default"
+  },
+  {
     "character": "justia",
     "skin": "000296",
     "name": "悠絲緹亞",
     "costume": "仲夏之夢",
     "portrait": "0/default",
     "reward": "2/default"
+  },
+  {
+    "character": "king_of_rotein_gray",
+    "skin": "400049",
+    "name": "羅坦國王格雷",
+    "costume": "400049",
+    "portrait": "0/default"
+  },
+  {
+    "character": "kry",
+    "skin": "101501",
+    "name": "克萊",
+    "costume": "解放的掠奪者",
+    "portrait": "0/default"
+  },
+  {
+    "character": "kry",
+    "skin": "101502",
+    "name": "克萊",
+    "costume": "粗暴的學生",
+    "portrait": "0/default"
+  },
+  {
+    "character": "kyouka_uzen",
+    "skin": "021101",
+    "name": "羽前京香",
+    "costume": "無窮之鎖",
+    "portrait": "0/default"
+  },
+  {
+    "character": "lathel",
+    "skin": "000101",
+    "name": "拉德爾",
+    "costume": "草藥獵人",
+    "portrait": "0/default"
+  },
+  {
+    "character": "lathel",
+    "skin": "000102",
+    "name": "拉德爾",
+    "costume": "孤獨的生存者",
+    "portrait": "0/default"
+  },
+  {
+    "character": "lathel",
+    "skin": "000103",
+    "name": "拉德爾",
+    "costume": "霍爾蒙克斯",
+    "portrait": "0/default"
+  },
+  {
+    "character": "lathel",
+    "skin": "000104",
+    "name": "拉德爾",
+    "costume": "暗黑騎士",
+    "portrait": "0/default"
+  },
+  {
+    "character": "lathel",
+    "skin": "000105",
+    "name": "拉德爾",
+    "costume": "復仇的誓約",
+    "portrait": "0/default"
+  },
+  {
+    "character": "lathel",
+    "skin": "000106",
+    "name": "拉德爾",
+    "costume": "泳池派對",
+    "portrait": "0/default"
+  },
+  {
+    "character": "layla",
+    "skin": "003001",
+    "name": "蕾拉",
+    "costume": "創造的鐵砧",
+    "portrait": "0/default"
+  },
+  {
+    "character": "lecliss",
+    "skin": "060601",
+    "name": "萊克莉斯",
+    "costume": "殺人娃娃",
+    "portrait": "0/default"
+  },
+  {
+    "character": "lecliss",
+    "skin": "060602",
+    "name": "萊克莉斯",
+    "costume": "安卓女王",
+    "portrait": "0/default"
+  },
+  {
+    "character": "levia",
+    "skin": "067301",
+    "name": "萊維亞",
+    "costume": "田徑社社長",
+    "portrait": "0/default"
+  },
+  {
+    "character": "levia",
+    "skin": "067302",
+    "name": "萊維亞",
+    "costume": "忌妒之夜",
+    "portrait": "0/default"
+  },
+  {
+    "character": "levia",
+    "skin": "067303",
+    "name": "萊維亞",
+    "costume": "過熱",
+    "portrait": "0/default"
+  },
+  {
+    "character": "liatris",
+    "skin": "001201",
+    "name": "莉亞特里斯",
+    "costume": "羅戴夫之星",
+    "portrait": "0/default"
+  },
+  {
+    "character": "liatris",
+    "skin": "001206",
+    "name": "莉亞特里斯",
+    "costume": "霓虹跟蹤狂",
+    "portrait": "0/default"
+  },
+  {
+    "character": "liatris",
+    "skin": "001207",
+    "name": "莉亞特里斯",
+    "costume": "女僕代號R",
+    "portrait": "0/default"
+  },
+  {
+    "character": "liatris",
+    "skin": "001297",
+    "name": "莉亞特里斯",
+    "costume": "甜蜜的誘惑",
+    "portrait": "0/default"
+  },
+  {
+    "character": "liberta",
+    "skin": "003801",
+    "name": "黎維塔",
+    "costume": "暗黑聖女",
+    "portrait": "0/default"
+  },
+  {
+    "character": "liberta",
+    "skin": "003802",
+    "name": "黎維塔",
+    "costume": "溫泉管理者",
+    "portrait": "0/default"
+  },
+  {
+    "character": "liberta",
+    "skin": "003803",
+    "name": "黎維塔",
+    "costume": "奇蹟玫瑰",
+    "portrait": "0/default"
   },
   {
     "character": "liberta",
@@ -64,12 +827,61 @@
     "reward": "2/default"
   },
   {
+    "character": "lisianne",
+    "skin": "100301",
+    "name": "莉西安",
+    "costume": "流浪神職人員",
+    "portrait": "0/default"
+  },
+  {
+    "character": "loen",
+    "skin": "003201",
+    "name": "羅安",
+    "costume": "最後希望",
+    "portrait": "0/default"
+  },
+  {
+    "character": "loen",
+    "skin": "003202",
+    "name": "羅安",
+    "costume": "田徑社社員",
+    "portrait": "0/default"
+  },
+  {
     "character": "loen",
     "skin": "003203",
     "name": "羅安",
     "costume": "名人兔女郎",
     "portrait": "0/default",
     "reward": "2/default"
+  },
+  {
+    "character": "lucrezia",
+    "skin": "100601",
+    "name": "盧克雷齊亞",
+    "costume": "誘惑的翅膀",
+    "portrait": "0/default"
+  },
+  {
+    "character": "luvencia",
+    "skin": "067502",
+    "name": "盧班希亞",
+    "costume": "印鑑掠奪者",
+    "portrait": "0/default"
+  },
+  {
+    "character": "luvencia",
+    "skin": "067503",
+    "name": "盧班希亞",
+    "costume": "野犬",
+    "portrait": "0/default"
+  },
+  {
+    "character": "luvencia",
+    "skin": "067504",
+    "name": "盧班希亞",
+    "costume": "海洋先鋒",
+    "portrait": "0/default"
   },
   {
     "character": "luvencia",
@@ -80,12 +892,124 @@
     "reward": "2/stage1"
   },
   {
+    "character": "lydia",
+    "skin": "103301",
+    "name": "黎迪雅",
+    "costume": "實習槍兵",
+    "portrait": "0/default"
+  },
+  {
+    "character": "mamonir",
+    "skin": "067801",
+    "name": "馬莫尼勒",
+    "costume": "死亡之夜",
+    "portrait": "0/default"
+  },
+  {
+    "character": "mamonir",
+    "skin": "067803",
+    "name": "馬莫尼勒",
+    "costume": "奇蹟海洋",
+    "portrait": "0/default"
+  },
+  {
+    "character": "mamonir",
+    "skin": "067804",
+    "name": "馬莫尼勒",
+    "costume": "奇蹟聖誕",
+    "portrait": "0/default"
+  },
+  {
+    "character": "maria",
+    "skin": "103601",
+    "name": "瑪麗亞",
+    "costume": "大魔法師",
+    "portrait": "0/default"
+  },
+  {
+    "character": "marianne_dumain",
+    "skin": "9016",
+    "name": "瑪麗安娜·杜芒",
+    "costume": "9016",
+    "portrait": "0/default"
+  },
+  {
+    "character": "michaela",
+    "skin": "067401",
+    "name": "米卡埃拉",
+    "costume": "海邊正義",
+    "portrait": "0/default"
+  },
+  {
+    "character": "michaela",
+    "skin": "067402",
+    "name": "米卡埃拉",
+    "costume": "簽名女王",
+    "portrait": "0/default"
+  },
+  {
+    "character": "michaela",
+    "skin": "067403",
+    "name": "米卡埃拉",
+    "costume": "神聖者",
+    "portrait": "0/default"
+  },
+  {
+    "character": "michaela",
+    "skin": "067491",
+    "name": "米卡埃拉",
+    "costume": "終極解脫",
+    "portrait": "0/default"
+  },
+  {
+    "character": "minigame",
+    "skin": "minigame1",
+    "name": "小遊戲",
+    "costume": "Slap! Slap! Pop!",
+    "portrait": "0/default"
+  },
+  {
+    "character": "morpeah",
+    "skin": "003401",
+    "name": "墨菲亞",
+    "costume": "海邊度假",
+    "portrait": "0/default"
+  },
+  {
     "character": "morpeah",
     "skin": "003402",
     "name": "墨菲亞",
     "costume": "白日夢兔女郎",
     "portrait": "0/default",
     "reward": "2/default"
+  },
+  {
+    "character": "morpeah",
+    "skin": "003403",
+    "name": "墨菲亞",
+    "costume": "使者",
+    "portrait": "0/default"
+  },
+  {
+    "character": "nartas",
+    "skin": "065802",
+    "name": "納羅達斯",
+    "costume": "無名道士",
+    "portrait": "0/default"
+  },
+  {
+    "character": "nebris",
+    "skin": "003301",
+    "name": "內布利斯",
+    "costume": "迷宮的門衛",
+    "portrait": "0/default"
+  },
+  {
+    "character": "nebris",
+    "skin": "003302",
+    "name": "內布利斯",
+    "costume": "鬆散的救生員",
+    "portrait": "0/default"
   },
   {
     "character": "nebris",
@@ -96,12 +1020,96 @@
     "reward": "2/default"
   },
   {
+    "character": "nebris",
+    "skin": "003392",
+    "name": "內布利斯",
+    "costume": "幸運比基尼",
+    "portrait": "0/default"
+  },
+  {
+    "character": "nekyndalia",
+    "skin": "004301",
+    "name": "涅肯達莉亞",
+    "costume": "致命之眼",
+    "portrait": "0/default"
+  },
+  {
+    "character": "nekyndalia",
+    "skin": "004302",
+    "name": "涅肯達莉亞",
+    "costume": "殘破木乃伊",
+    "portrait": "0/default"
+  },
+  {
+    "character": "nekyndalia",
+    "skin": "400070",
+    "name": "涅肯達莉亞",
+    "costume": "400070",
+    "portrait": "0/default"
+  },
+  {
+    "character": "night_world_lathel",
+    "skin": "400042",
+    "name": "夜世界拉德爾",
+    "costume": "400042",
+    "portrait": "0/default"
+  },
+  {
+    "character": "olivier",
+    "skin": "003601",
+    "name": "奧利維爾",
+    "costume": "忠實之翼",
+    "portrait": "0/default"
+  },
+  {
+    "character": "olivier",
+    "skin": "003602",
+    "name": "奧利維爾",
+    "costume": "使者",
+    "portrait": "0/default"
+  },
+  {
+    "character": "olivier",
+    "skin": "003603",
+    "name": "奧利維爾",
+    "costume": "墮落之翼",
+    "portrait": "0/default"
+  },
+  {
     "character": "olivier",
     "skin": "003604",
     "name": "奧利維爾",
     "costume": "引退的傳奇",
     "portrait": "0/default",
     "reward": "2/default"
+  },
+  {
+    "character": "olivier",
+    "skin": "003694",
+    "name": "奧利維爾",
+    "costume": "魔法冬日",
+    "portrait": "0/default"
+  },
+  {
+    "character": "olstein",
+    "skin": "000601",
+    "name": "奧爾施塔因",
+    "costume": "魔獸學家",
+    "portrait": "0/default"
+  },
+  {
+    "character": "olstein",
+    "skin": "000604",
+    "name": "奧爾施塔因",
+    "costume": "青雲道士",
+    "portrait": "0/default"
+  },
+  {
+    "character": "palette",
+    "skin": "004201",
+    "name": "帕萊特",
+    "costume": "恐懼之夢",
+    "portrait": "0/default"
   },
   {
     "character": "palette",
@@ -112,6 +1120,237 @@
     "reward": "2/default"
   },
   {
+    "character": "priestess",
+    "skin": "020701",
+    "name": "女神官",
+    "costume": "地母神的祭司",
+    "portrait": "0/default"
+  },
+  {
+    "character": "rafina",
+    "skin": "060701",
+    "name": "拉菲娜",
+    "costume": "鋼鐵引擎",
+    "portrait": "0/default"
+  },
+  {
+    "character": "rafina",
+    "skin": "060702",
+    "name": "拉菲娜",
+    "costume": "代號A",
+    "portrait": "0/default"
+  },
+  {
+    "character": "rafina",
+    "skin": "060706",
+    "name": "拉菲娜",
+    "costume": "遊戲社",
+    "portrait": "0/default"
+  },
+  {
+    "character": "refithea",
+    "skin": "066801",
+    "name": "芮彼泰雅",
+    "costume": "貪婪之星",
+    "portrait": "0/default"
+  },
+  {
+    "character": "refithea",
+    "skin": "066802",
+    "name": "芮彼泰雅",
+    "costume": "純白的祝福",
+    "portrait": "0/default"
+  },
+  {
+    "character": "refithea",
+    "skin": "066802_c",
+    "name": "芮彼泰雅",
+    "costume": "純白的祝福（審查版）",
+    "portrait": "0/default"
+  },
+  {
+    "character": "refithea",
+    "skin": "066803",
+    "name": "芮彼泰雅",
+    "costume": "水上精靈",
+    "portrait": "0/default"
+  },
+  {
+    "character": "remnunt",
+    "skin": "100401",
+    "name": "雷南特",
+    "costume": "戰鬥醫師",
+    "portrait": "0/default"
+  },
+  {
+    "character": "ren_yamashiro",
+    "skin": "021301",
+    "name": "山城戀",
+    "costume": "無限宇宙之全一",
+    "portrait": "0/default"
+  },
+  {
+    "character": "ren_yamashiro",
+    "skin": "021391",
+    "name": "山城戀",
+    "costume": "主僕逆轉",
+    "portrait": "0/default"
+  },
+  {
+    "character": "rigenette",
+    "skin": "103401",
+    "name": "莉茲內",
+    "costume": "小獵人",
+    "portrait": "0/default"
+  },
+  {
+    "character": "roche",
+    "skin": "000001",
+    "name": "洛茲",
+    "costume": "000001",
+    "portrait": "0/default"
+  },
+  {
+    "character": "rou",
+    "skin": "000501",
+    "name": "魯",
+    "costume": "白色貓咪",
+    "portrait": "0/default"
+  },
+  {
+    "character": "rou",
+    "skin": "000502",
+    "name": "魯",
+    "costume": "小紅帽",
+    "portrait": "0/default"
+  },
+  {
+    "character": "rou",
+    "skin": "000502_c",
+    "name": "魯",
+    "costume": "小紅帽（審查版）",
+    "portrait": "0/default"
+  },
+  {
+    "character": "rou",
+    "skin": "000504",
+    "name": "魯",
+    "costume": "自然的腳爪",
+    "portrait": "0/default"
+  },
+  {
+    "character": "rou",
+    "skin": "000506",
+    "name": "魯",
+    "costume": "流浪貓",
+    "portrait": "0/default"
+  },
+  {
+    "character": "roxy",
+    "skin": "020101",
+    "name": "洛琪希",
+    "costume": "受尊敬的師傅",
+    "portrait": "0/default"
+  },
+  {
+    "character": "roxy",
+    "skin": "020102",
+    "name": "洛琪希",
+    "costume": "洩露的慾望",
+    "portrait": "0/default"
+  },
+  {
+    "character": "rubia",
+    "skin": "000801",
+    "name": "露比雅",
+    "costume": "沙漠之刺",
+    "portrait": "0/default"
+  },
+  {
+    "character": "rubia",
+    "skin": "000804",
+    "name": "露比雅",
+    "costume": "大海女帝",
+    "portrait": "0/default"
+  },
+  {
+    "character": "rubia",
+    "skin": "000806",
+    "name": "露比雅",
+    "costume": "女僕代號C",
+    "portrait": "0/default"
+  },
+  {
+    "character": "rubia",
+    "skin": "000807",
+    "name": "露比雅",
+    "costume": "女僕比基尼",
+    "portrait": "0/default"
+  },
+  {
+    "character": "rudina",
+    "skin": "400100",
+    "name": "露迪娜",
+    "costume": "400100",
+    "portrait": "0/default"
+  },
+  {
+    "character": "sacred_justia",
+    "skin": "003501",
+    "name": "神聖悠絲緹亞",
+    "costume": "找回的命運",
+    "portrait": "0/default"
+  },
+  {
+    "character": "sacred_justia",
+    "skin": "003502",
+    "name": "神聖悠絲緹亞",
+    "costume": "純白聖誕",
+    "portrait": "0/default"
+  },
+  {
+    "character": "samay",
+    "skin": "101401",
+    "name": "莎美",
+    "costume": "溫柔的解放者",
+    "portrait": "0/default"
+  },
+  {
+    "character": "samay",
+    "skin": "101402",
+    "name": "莎美",
+    "costume": "和藹的學生",
+    "portrait": "0/default"
+  },
+  {
+    "character": "scheherazade",
+    "skin": "000301",
+    "name": "莎赫拉查德",
+    "costume": "蒼藍魔女",
+    "portrait": "0/default"
+  },
+  {
+    "character": "scheherazade",
+    "skin": "000303",
+    "name": "莎赫拉查德",
+    "costume": "魔法學校教授",
+    "portrait": "0/default"
+  },
+  {
+    "character": "scheherazade",
+    "skin": "000304",
+    "name": "莎赫拉查德",
+    "costume": "代號S",
+    "portrait": "0/default"
+  },
+  {
+    "character": "scheherazade",
+    "skin": "000306",
+    "name": "莎赫拉查德",
+    "costume": "泳池派對",
+    "portrait": "0/default"
+  },
+  {
     "character": "scheherazade",
     "skin": "000396",
     "name": "莎赫拉查德",
@@ -120,12 +1359,124 @@
     "reward": "2/default"
   },
   {
+    "character": "seir",
+    "skin": "101101",
+    "name": "賽爾",
+    "costume": "惡魔之女",
+    "portrait": "0/default"
+  },
+  {
+    "character": "seir",
+    "skin": "101101_c",
+    "name": "賽爾",
+    "costume": "惡魔之女（審查版）",
+    "portrait": "0/default"
+  },
+  {
+    "character": "seir",
+    "skin": "101102",
+    "name": "賽爾",
+    "costume": "B級偶像",
+    "portrait": "0/default"
+  },
+  {
+    "character": "seir",
+    "skin": "101102_c",
+    "name": "賽爾",
+    "costume": "B級偶像（審查版）",
+    "portrait": "0/default"
+  },
+  {
+    "character": "seir",
+    "skin": "101103",
+    "name": "賽爾",
+    "costume": "新進員工",
+    "portrait": "0/default"
+  },
+  {
+    "character": "sonya",
+    "skin": "003901",
+    "name": "索妮亞",
+    "costume": "潛藏的夢",
+    "portrait": "0/default"
+  },
+  {
+    "character": "sonya",
+    "skin": "003902",
+    "name": "索妮亞",
+    "costume": "賣南瓜的少女",
+    "portrait": "0/default"
+  },
+  {
+    "character": "spatti",
+    "skin": "400050",
+    "name": "史佩堤",
+    "costume": "400050",
+    "portrait": "0/default"
+  },
+  {
+    "character": "sword_maiden",
+    "skin": "020901",
+    "name": "劍之聖女",
+    "costume": "至高神的大主教",
+    "portrait": "0/default"
+  },
+  {
+    "character": "sylvia",
+    "skin": "001001",
+    "name": "席比雅",
+    "costume": "沙漠之花",
+    "portrait": "0/default"
+  },
+  {
+    "character": "sylvia",
+    "skin": "001002",
+    "name": "席比雅",
+    "costume": "劍后",
+    "portrait": "0/default"
+  },
+  {
+    "character": "sylvia",
+    "skin": "001004",
+    "name": "席比雅",
+    "costume": "海軍上將",
+    "portrait": "0/default"
+  },
+  {
     "character": "sylvia",
     "skin": "001006",
     "name": "席比雅",
     "costume": "比基尼特務",
     "portrait": "0/default",
     "reward": "2/default"
+  },
+  {
+    "character": "sylvia",
+    "skin": "001092",
+    "name": "席比雅",
+    "costume": "紅蓮",
+    "portrait": "0/default"
+  },
+  {
+    "character": "tenka_izumo",
+    "skin": "021201",
+    "name": "出雲天花",
+    "costume": "天御鳥命",
+    "portrait": "0/default"
+  },
+  {
+    "character": "tenka_izumo",
+    "skin": "021291",
+    "name": "出雲天花",
+    "costume": "特別外出",
+    "portrait": "0/default"
+  },
+  {
+    "character": "teresse",
+    "skin": "001101",
+    "name": "泰瑞絲",
+    "costume": "破壞的天使",
+    "portrait": "0/default"
   },
   {
     "character": "teresse",
@@ -137,11 +1488,25 @@
   },
   {
     "character": "teresse",
+    "skin": "001107",
+    "name": "泰瑞絲",
+    "costume": "海邊天使",
+    "portrait": "0/default"
+  },
+  {
+    "character": "teresse",
     "skin": "001197",
     "name": "泰瑞絲",
     "costume": "奶牛比基尼",
     "portrait": "0/default",
     "reward": "2/default"
+  },
+  {
+    "character": "tyr",
+    "skin": "004101",
+    "name": "提爾",
+    "costume": "星光守護者",
+    "portrait": "0/default"
   },
   {
     "character": "tyr",
@@ -152,12 +1517,96 @@
     "reward": "2/default"
   },
   {
+    "character": "tyr",
+    "skin": "004192",
+    "name": "提爾",
+    "costume": "傻呼呼小狼",
+    "portrait": "0/default"
+  },
+  {
+    "character": "valze",
+    "skin": "068001",
+    "name": "斐傑",
+    "costume": "背叛之夜",
+    "portrait": "0/default"
+  },
+  {
+    "character": "valze",
+    "skin": "400123",
+    "name": "斐傑",
+    "costume": "400123",
+    "portrait": "0/default"
+  },
+  {
+    "character": "veila",
+    "skin": "300701",
+    "name": "貝拉",
+    "costume": "300701",
+    "portrait": "0/default"
+  },
+  {
+    "character": "venaka",
+    "skin": "067201",
+    "name": "貝那卡",
+    "costume": "DJ",
+    "portrait": "0/default"
+  },
+  {
+    "character": "venaka",
+    "skin": "067202",
+    "name": "貝那卡",
+    "costume": "風之舞姬",
+    "portrait": "0/default"
+  },
+  {
+    "character": "venaka",
+    "skin": "067203",
+    "name": "貝那卡",
+    "costume": "勝利應援",
+    "portrait": "0/default"
+  },
+  {
+    "character": "ventana",
+    "skin": "067002",
+    "name": "班塔納",
+    "costume": "白雪公主",
+    "portrait": "0/default"
+  },
+  {
+    "character": "ventana",
+    "skin": "067003",
+    "name": "班塔納",
+    "costume": "回歸偶像",
+    "portrait": "0/default"
+  },
+  {
     "character": "ventana",
     "skin": "067004",
     "name": "班塔納",
     "costume": "溫泉修行者",
     "portrait": "0/default",
     "reward": "2/default"
+  },
+  {
+    "character": "wiggle",
+    "skin": "100501",
+    "name": "威格",
+    "costume": "炸彈狂",
+    "portrait": "0/default"
+  },
+  {
+    "character": "wiggle",
+    "skin": "100502",
+    "name": "威格",
+    "costume": "帽T下的炸彈",
+    "portrait": "0/default"
+  },
+  {
+    "character": "wilhelmina",
+    "skin": "067601",
+    "name": "威廉明娜",
+    "costume": "鋼鐵君主",
+    "portrait": "0/default"
   },
   {
     "character": "wilhelmina",
@@ -168,12 +1617,89 @@
     "reward": "2/default"
   },
   {
+    "character": "wilhelmina",
+    "skin": "067604",
+    "name": "威廉明娜",
+    "costume": "冰雪女王",
+    "portrait": "0/default"
+  },
+  {
+    "character": "yomi",
+    "skin": "020201",
+    "name": "詠",
+    "costume": "溫和的破壞者",
+    "portrait": "0/default"
+  },
+  {
+    "character": "young_hansen",
+    "skin": "400017",
+    "name": "幼年漢森",
+    "costume": "400017",
+    "portrait": "0/default"
+  },
+  {
+    "character": "young_justia",
+    "skin": "400135",
+    "name": "幼年悠絲緹亞",
+    "costume": "400135",
+    "portrait": "0/default"
+  },
+  {
+    "character": "young_liberta",
+    "skin": "400001",
+    "name": "幼年黎維塔",
+    "costume": "400001",
+    "portrait": "0/default"
+  },
+  {
+    "character": "yozakura",
+    "skin": "020301",
+    "name": "夜櫻",
+    "costume": "信念之拳",
+    "portrait": "0/default"
+  },
+  {
+    "character": "yumi",
+    "skin": "020401",
+    "name": "雪泉",
+    "costume": "雪花之舞",
+    "portrait": "0/default"
+  },
+  {
+    "character": "yuri",
+    "skin": "065102",
+    "name": "尤里",
+    "costume": "白雷",
+    "portrait": "0/default"
+  },
+  {
+    "character": "yuri",
+    "skin": "065103",
+    "name": "尤里",
+    "costume": "回歸偶像",
+    "portrait": "0/default"
+  },
+  {
     "character": "yuri",
     "skin": "065193",
     "name": "尤里",
     "costume": "永遠的吉祥物",
     "portrait": "0/default",
     "reward": "2/default"
+  },
+  {
+    "character": "zenith",
+    "skin": "061402",
+    "name": "傑尼斯",
+    "costume": "羅賓漢",
+    "portrait": "0/default"
+  },
+  {
+    "character": "zenith",
+    "skin": "061404",
+    "name": "傑尼斯",
+    "costume": "水上守護者",
+    "portrait": "0/default"
   },
   {
     "character": "zenith",
