@@ -1,5 +1,6 @@
 import {loadRuntime} from "./portrait.mjs";
 import models from "./reward-models.mjs";
+import {enableRewardZoom} from "./reward-zoom.mjs";
 
 const modelBase = "https://raw.githubusercontent.com/Zormolo/Brown-Dust-2-Assets/9b859e8e30e6cbb5ce81e8f83a4512b1ddb615b7/assets/spine/interaction/";
 
@@ -9,8 +10,11 @@ export function mountReward(stage, actor) {
   panel.className = "inline-reward";
   const status = document.createElement("p");
   status.setAttribute("role", "status");
+  const viewport = document.createElement("div");
+  viewport.className = "reward-viewport";
   const host = document.createElement("div");
   host.className = "reward-model";
+  viewport.append(host);
   const controls = document.createElement("div");
   controls.className = "reward-controls";
   const scene = document.createElement("select");
@@ -23,8 +27,11 @@ export function mountReward(stage, actor) {
   const play = document.createElement("button");
   play.textContent = "播放動作";
   play.disabled = true;
-  controls.append(scene, moves, play);
-  panel.append(host, status, controls);
+  const resetZoom = document.createElement("button");
+  resetZoom.textContent = "還原縮放";
+  const resetView = enableRewardZoom(viewport, host, resetZoom);
+  controls.append(scene, moves, play, resetZoom);
+  panel.append(viewport, status, controls);
   stage.replaceChildren(panel);
 
   let player, version = 0;
@@ -36,6 +43,7 @@ export function mountReward(stage, actor) {
   function loadScene(index) {
     const current = ++version;
     disposePlayer();
+    resetView();
     play.disabled = true;
     moves.hidden = true;
     status.textContent = "載入有緣之客…";
@@ -80,7 +88,7 @@ export function mountReward(stage, actor) {
             loaded.animationState.addAnimation(0, idle.name, true, 0);
           };
           host.onclick = () => play.click();
-          status.textContent = actions.length ? "點一下畫面，或選擇一個動作播放。" : "";
+          status.textContent = actions.length ? "點一下畫面播放動作。用雙指縮放，放大後可拖曳。" : "";
         },
         error: fail
       });
