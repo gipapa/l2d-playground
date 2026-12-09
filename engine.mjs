@@ -1,3 +1,5 @@
+export const moods = new Set(["neutral", "wary", "sad", "surprise", "anger", "smile"]);
+
 export function parseScript(raw, fallback = "未命名劇本") {
   const lines = raw.replace(/^\uFEFF/, "").split(/\r\n?|\n/);
   let title = fallback, scene;
@@ -29,7 +31,12 @@ export function parseScript(raw, fallback = "未命名劇本") {
     }
     if (scene.choices.length) fail(i, "台詞放在選項之前");
     const m = /^([^：:]{1,24})[：:]\s*(.+)$/.exec(s);
-    scene.lines.push({speaker:m?.[1].trim() || "旁白", text:m?.[2] || s});
+    const speaker = m?.[1].trim() || "旁白";
+    const expression = /^(角色|旁白)\{([^{}]*)\}$/.exec(speaker);
+    if (expression && !moods.has(expression[2])) fail(i, "找不到表情：" + expression[2]);
+    const line = {speaker: expression?.[1] ?? speaker, text:m?.[2] || s};
+    if (expression) line.mood = expression[2];
+    scene.lines.push(line);
   }
   if (!scenes.length) throw new Error("劇本是空的。請加入至少一句台詞。");
   for (const [i, s] of scenes.entries()) {
@@ -46,7 +53,7 @@ export function parseScript(raw, fallback = "未命名劇本") {
     for (const id of s.choices.map(c=>c.target).concat(s.next || [])) queue.push(byId.get(id));
   }
   if (!scenes.some(s=>seen.has(s.id) && s.end==="win")) throw new Error("從第一幕走不到通關結局，請加上可達的 @通關 場景。");
-  return {title, scenes, byId};
+  return {title, scenes, byId, endings: scenes.filter(s => seen.has(s.id) && s.end)};
 }
 
 export const origin = "https://l2dviewer-k7q2.pages.dev";

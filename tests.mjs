@@ -7,10 +7,18 @@ test("plaintext with BOM and Windows endlines",()=>{
  const s=parseScript("\uFEFF旁白：開幕\r\n謝幕").scenes[0];
  assert.deepEqual(s.lines.map(l=>l.text),["開幕","謝幕"]);assert.equal(s.end,"win");
 });
-test("demo has branches leading to a reward and ordinary ending",()=>{
+test("demo exposes three reachable endings; the reveal leads to the final choice",()=>{
  const game=parseScript(readFileSync(new URL("demo.txt",import.meta.url),"utf8"));
- assert.deepEqual(game.scenes[0].choices.map(c=>c.target),["booth","platform"]);
- assert.equal(game.byId.get("encore").end,"win");assert.equal(game.byId.get("tomorrow").end,"end");
+ assert.deepEqual(game.scenes[0].choices.map(c=>c.target),["ledger","pocket"]);
+ assert.deepEqual(game.endings.map(s=>[s.id,s.end]),[["order","end"],["stay","end"],["dawn","win"]]);
+ assert.deepEqual(game.byId.get("truth").choices.map(c=>c.target),["broadcast","stay"]);
+});
+test("optional expressions retain speakers; legacy scripts need no tags",()=>{
+ const [talk, narration, legacy] = parseScript("角色{sad}：停一下。\n旁白{smile}：她想起來了。\n角色：我懂了。").scenes[0].lines;
+ assert.deepEqual(talk, {speaker:"角色", mood:"sad", text:"停一下。"});
+ assert.equal(narration.mood, "smile");
+ assert.equal(legacy.mood, undefined);
+ assert.throws(()=>parseScript("角色{unknown}：停一下。"), /第 1 行/);
 });
 test("fallthrough and a cycle with an exit",()=>{
  const game=parseScript("[a]\nx\n[b]\ny\n* loop -> a\n* finish -> c\n[c]\nz");

@@ -1,17 +1,17 @@
 import {mountPortrait} from "./portrait.mjs";
 import {parseScript, resolveCast, origin} from "./engine.mjs";
 const el = id => document.getElementById(id);
-let cast = [], game, actor, scene, beat, generation = 0, ready = false, reading = false;
+const castURL = origin + "/#/g/bd2/c/glacia?skin=066907";
+let game, actor, scene, beat, generation = 0, ready = false, reading = false;
+let demoScript, activeScript, portrait;
+const decisions = [];
+const unlocked = new Set();
 function report(message="") { el("error").textContent=message; }
 function startState(){ el("start").disabled=!ready || reading; }
 function updatePreview(){
   const header = el("source").value.match(/^\s*# (.+)/);
   el("poster-title").textContent = header?.[1].trim() || fallback();
-  try {
-    const c=resolveCast(el("cast-url").value, cast);
-    el("poster-cast").textContent=c.name+" ／ "+c.costume;
-    el("cast-list").value=c.character+"/"+c.skin;
-  } catch { el("poster-cast").textContent="請選擇角色造型"; el("cast-list").value=""; }
+  el("premise").hidden = el("source").value !== demoScript;
 }
 function fallback(){return el("script-file").files[0]?.name.replace(/\.txt$/i,"") || "我的劇本";}
 el("script-file").onchange=async()=>{
@@ -26,48 +26,74 @@ el("script-file").onchange=async()=>{
   finally{if(id===generation){reading=false;startState();updatePreview();}}
 };
 el("source").oninput=()=>{report();updatePreview()};
-el("cast-url").oninput=()=>{report();updatePreview()};
-el("cast-list").onchange=()=>{
-  const [c,s]=el("cast-list").value.split("/");
-  if(!s)return;
-  el("cast-url").value=origin+"/#/g/bd2/c/"+encodeURIComponent(c)+"?skin="+encodeURIComponent(s);
-  report();updatePreview();
-};
-const usesNativeViewer = /iPad|iPhone|iPod/.test(navigator.userAgent)
-  || (/AppleWebKit/.test(navigator.userAgent) && !/Chrome|Chromium|Edg|OPR/.test(navigator.userAgent));
-let unmountNativeViewer;
 function clearStage() {
-  unmountNativeViewer?.();
-  unmountNativeViewer = undefined;
+  portrait?.dispose();
+  portrait = undefined;
+  el("touch").disabled = true;
   el("stage").replaceChildren();
 }
-function mountPortraitStage(url){
+function react(){
+  const reply = portrait?.react();
+  if (reply) el("reaction").textContent = reply;
+}
+el("touch").onclick = react;
+function mountPortraitStage(){
   clearStage();
   el("costume").textContent=actor.name+" ／ "+actor.costume;
-  el("external").href=url;
-  if (usesNativeViewer) {
-    unmountNativeViewer = mountPortrait(el("stage"), actor);
-    return;
-  }
-  const frame=document.createElement("iframe");
-  frame.title=actor.name+"・角色立繪";
-  frame.referrerPolicy="no-referrer";frame.allow="fullscreen";frame.allowFullscreen=true;
-  frame.src=url;el("stage").replaceChildren(frame);
+  el("external").href=castURL;
+  el("performance").hidden = el("text-only").checked;
+  if (el("performance").hidden) return;
+  portrait = mountPortrait(el("stage"), actor, {
+    onTouch: react,
+    onReady: ready => { el("touch").disabled = !ready; },
+    reducedMotion: matchMedia("(prefers-reduced-motion: reduce)").matches
+  });
 }
 function action(text,run){
   const b=document.createElement("button");b.textContent=text;b.onclick=run;el("actions").append(b);
+  return b;
 }
 function go(id){scene=game.byId.get(id);beat=0;render();}
+function restart(){
+  decisions.length = 0;
+  go(game.scenes[0].id);
+}
+el("rewind").onclick=()=>{
+  const previous = decisions.pop();
+  if (!previous) return;
+  ({scene, beat} = previous);
+  render();
+};
+el("endings").onclick=()=>{
+  el("ending-list").replaceChildren(...game.endings.map(ending=>{
+    const item = document.createElement("li");
+    item.textContent = unlocked.has(ending.id) ? ending.name : "尚未發現的結局";
+    return item;
+  }));
+  el("gallery").showModal();
+};
 function render(){
   const line=scene.lines[beat];el("where").textContent=scene.name;el("page").textContent=(beat+1)+" / "+scene.lines.length;
+  const last = beat === scene.lines.length - 1;
+  const choice = last && scene.choices.length > 0;
+  el("play").dataset.phase = last && scene.end ? scene.end : choice ? "choice" : "dialogue";
   el("speaker").textContent=line.speaker==="角色"?actor.name:line.speaker;
   el("line").textContent=line.text;el("actions").replaceChildren();
-  if(beat<scene.lines.length-1)action("下一句 →",()=>{beat++;render()});
-  else if(scene.choices.length)for(const c of scene.choices)action(c.label,()=>go(c.target));
-  else if(scene.next)action("下一幕 →",()=>go(scene.next));
+  el("reaction").textContent = "點擊立繪，看看她此刻的反應。";
+  portrait?.line(line.mood ?? "neutral", line.speaker === "角色");
+  el("rewind").disabled = !decisions.length;
+  if(!last)action("下一句 →",()=>{beat++;render()}).dataset.advance="";
+  else if(choice) {
+    for(const c of scene.choices)action(c.label,()=>{
+      if (scene.choices.length > 1) decisions.push({scene, beat});
+      go(c.target);
+    });
+  }
+  else if(scene.next)action("下一幕 →",()=>go(scene.next)).dataset.advance="";
   else {
+    unlocked.add(scene.id);
+    el("page").textContent = scene.end === "win" ? "通關結局" : "普通結局";
     if (scene.end === "win") {
-      el("page").textContent = "通關";
       if (actor.rewardURL) {
         const link = document.createElement("a");
         link.className = "reward-link";
@@ -78,22 +104,37 @@ function render(){
         el("actions").append(link);
       }
     }
-    action("再演一次", ()=>go(game.scenes[0].id));
+    action("從頭再演", restart);
   }
+  el("endings").textContent = `結局圖鑑 ${unlocked.size} / ${game.endings.length}`;
   el("line").focus({preventScroll:true});
 }
+document.addEventListener("keydown", event=>{
+  if (el("play").hidden || el("gallery").open || event.repeat || event.altKey || event.ctrlKey || event.metaKey) return;
+  if (event.target !== el("line") && event.target !== document.body) return;
+  const advance = el("actions").querySelector("[data-advance]");
+  if (advance && (event.key === " " || event.key === "Enter")) {
+    event.preventDefault();
+    advance.click();
+  } else if (el("play").dataset.phase === "choice" && /^[1-9]$/.test(event.key)) {
+    el("actions").children[Number(event.key) - 1]?.click();
+  }
+});
 el("setup-form").onsubmit=e=>{
   e.preventDefault();if(!ready || reading)return;report();
-  try{game=parseScript(el("source").value,fallback());actor=resolveCast(el("cast-url").value,cast);}
+  const source = el("source").value;
+  try{game=parseScript(source,fallback());}
   catch(err){report(err.message);return}
-  el("setup").hidden=true;el("play").hidden=false;el("play-title").textContent=game.title;mountPortraitStage(actor.portraitURL);go(game.scenes[0].id);window.scrollTo(0,0);
+  if (source !== activeScript) unlocked.clear();
+  activeScript = source;
+  el("setup").hidden=true;el("play").hidden=false;el("play-title").textContent=game.title;mountPortraitStage();restart();window.scrollTo(0,0);
 };
 el("back").onclick=()=>{clearStage();el("play").hidden=true;el("setup").hidden=false;el("start").focus();};
 async function load(path){const r=await fetch(path);if(!r.ok)throw Error("讀取失敗："+path);return r;}
 try{
   const [index,demo]=await Promise.all([load("./cast.json").then(r=>r.json()),load("./demo.txt").then(r=>r.text())]);
-  cast=index;if(!generation&&!el("source").value)el("source").value=demo;
-  el("cast-list").add(new Option("選擇角色與造型",""));
-  for(const c of cast)el("cast-list").add(new Option(c.name+" ／ "+c.costume,c.character+"/"+c.skin));
+  actor = resolveCast(castURL, index);
+  demoScript = demo;
+  if(!generation&&!el("source").value)el("source").value=demo;
   ready=true;startState();updatePreview();
 }catch(err){report(err.message+"，請重新整理。");}
